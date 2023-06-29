@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MobileProgramming</string>
+    <string name="number_b">number B</string>
+    <string name="number_a">number A</string>
+    <string name="divide">A/B</string>
+    <string name="multiply">A*B</string>
+    <string name="minus">A-B</string>
+    <string name="plus">A+B</string>
+    <string name="result">Результат</string>
+    <string name="exit">Выход</string>
+    <string name="graph">График</string>
+    <string name="calculator">Калькулятор</string>
+</resources>
